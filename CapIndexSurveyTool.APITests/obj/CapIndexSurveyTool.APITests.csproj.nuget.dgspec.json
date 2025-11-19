@@ -1,0 +1,312 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\tostd\\Desktop\\Cap-Index-Assessment\\CapIndexSurveyTool.APITests\\CapIndexSurveyTool.APITests.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\tostd\\Desktop\\Cap-Index-Assessment\\CapIndexSurveyTool.APITests\\CapIndexSurveyTool.APITests.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\tostd\\Desktop\\Cap-Index-Assessment\\CapIndexSurveyTool.APITests\\CapIndexSurveyTool.APITests.csproj",
+        "projectName": "CapIndexSurveyTool.APITests",
+        "projectPath": "C:\\Users\\tostd\\Desktop\\Cap-Index-Assessment\\CapIndexSurveyTool.APITests\\CapIndexSurveyTool.APITests.csproj",
+        "packagesPath": "C:\\Users\\tostd\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\tostd\\Desktop\\Cap-Index-Assessment\\CapIndexSurveyTool.APITests\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\tostd\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\tostd\\Desktop\\Cap-Index-Assessment\\CapIndexSurveyTool.API\\CapIndexSurveyTool.API.csproj": {
+                "projectPath": "C:\\Users\\tostd\\Desktop\\Cap-Index-Assessment\\CapIndexSurveyTool.API\\CapIndexSurveyTool.API.csproj"
+              },
+              "C:\\Users\\tostd\\Desktop\\Cap-Index-Assessment\\CapIndexSurveyTool.DomainEntities\\CapIndexSurveyTool.DomainEntities.csproj": {
+                "projectPath": "C:\\Users\\tostd\\Desktop\\Cap-Index-Assessment\\CapIndexSurveyTool.DomainEntities\\CapIndexSurveyTool.DomainEntities.csproj"
+              },
+              "C:\\Users\\tostd\\Desktop\\Cap-Index-Assessment\\CapIndexSurveyTool.Infrastructure\\CapIndexSurveyTool.Infrastructure.csproj": {
+                "projectPath": "C:\\Users\\tostd\\Desktop\\Cap-Index-Assessment\\CapIndexSurveyTool.Infrastructure\\CapIndexSurveyTool.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.NET.Test.Sdk": {
+              "target": "Package",
+              "version": "[17.12.0, )"
+            },
+            "coverlet.collector": {
+              "target": "Package",
+              "version": "[6.0.2, )"
+            },
+            "xunit": {
+              "target": "Package",
+              "version": "[2.9.2, )"
+            },
+            "xunit.runner.visualstudio": {
+              "target": "Package",
+              "version": "[2.8.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\tostd\\Desktop\\Cap-Index-Assessment\\CapIndexSurveyTool.API\\CapIndexSurveyTool.API.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\tostd\\Desktop\\Cap-Index-Assessment\\CapIndexSurveyTool.API\\CapIndexSurveyTool.API.csproj",
+        "projectName": "CapIndexSurveyTool.API",
+        "projectPath": "C:\\Users\\tostd\\Desktop\\Cap-Index-Assessment\\CapIndexSurveyTool.API\\CapIndexSurveyTool.API.csproj",
+        "packagesPath": "C:\\Users\\tostd\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\tostd\\Desktop\\Cap-Index-Assessment\\CapIndexSurveyTool.API\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\tostd\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\tostd\\Desktop\\Cap-Index-Assessment\\CapIndexSurveyTool.DomainEntities\\CapIndexSurveyTool.DomainEntities.csproj": {
+                "projectPath": "C:\\Users\\tostd\\Desktop\\Cap-Index-Assessment\\CapIndexSurveyTool.DomainEntities\\CapIndexSurveyTool.DomainEntities.csproj"
+              },
+              "C:\\Users\\tostd\\Desktop\\Cap-Index-Assessment\\CapIndexSurveyTool.Infrastructure\\CapIndexSurveyTool.Infrastructure.csproj": {
+                "projectPath": "C:\\Users\\tostd\\Desktop\\Cap-Index-Assessment\\CapIndexSurveyTool.Infrastructure\\CapIndexSurveyTool.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "FluentValidation": {
+              "target": "Package",
+              "version": "[12.1.0, )"
+            },
+            "FluentValidation.AspNetCore": {
+              "target": "Package",
+              "version": "[11.3.1, )"
+            },
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Microsoft.EntityFrameworkCore.InMemory": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[9.0.6, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\tostd\\Desktop\\Cap-Index-Assessment\\CapIndexSurveyTool.DomainEntities\\CapIndexSurveyTool.DomainEntities.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\tostd\\Desktop\\Cap-Index-Assessment\\CapIndexSurveyTool.DomainEntities\\CapIndexSurveyTool.DomainEntities.csproj",
+        "projectName": "CapIndexSurveyTool.DomainEntities",
+        "projectPath": "C:\\Users\\tostd\\Desktop\\Cap-Index-Assessment\\CapIndexSurveyTool.DomainEntities\\CapIndexSurveyTool.DomainEntities.csproj",
+        "packagesPath": "C:\\Users\\tostd\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\tostd\\Desktop\\Cap-Index-Assessment\\CapIndexSurveyTool.DomainEntities\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\tostd\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\tostd\\Desktop\\Cap-Index-Assessment\\CapIndexSurveyTool.Infrastructure\\CapIndexSurveyTool.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\tostd\\Desktop\\Cap-Index-Assessment\\CapIndexSurveyTool.Infrastructure\\CapIndexSurveyTool.Infrastructure.csproj",
+        "projectName": "CapIndexSurveyTool.Infrastructure",
+        "projectPath": "C:\\Users\\tostd\\Desktop\\Cap-Index-Assessment\\CapIndexSurveyTool.Infrastructure\\CapIndexSurveyTool.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\tostd\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\tostd\\Desktop\\Cap-Index-Assessment\\CapIndexSurveyTool.Infrastructure\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\tostd\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

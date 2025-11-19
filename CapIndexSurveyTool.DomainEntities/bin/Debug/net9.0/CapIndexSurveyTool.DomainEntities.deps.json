@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "CapIndexSurveyTool.DomainEntities/1.0.0": {
+        "runtime": {
+          "CapIndexSurveyTool.DomainEntities.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CapIndexSurveyTool.DomainEntities/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,11 @@
+C:\Users\tostd\Desktop\Cap-Index-Assessment\CapIndexSurveyTool.DomainEntities\obj\Debug\net9.0\CapIndexSurveyTool.DomainEntities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tostd\Desktop\Cap-Index-Assessment\CapIndexSurveyTool.DomainEntities\obj\Debug\net9.0\CapIndexSurveyTool.DomainEntities.AssemblyInfoInputs.cache
+C:\Users\tostd\Desktop\Cap-Index-Assessment\CapIndexSurveyTool.DomainEntities\obj\Debug\net9.0\CapIndexSurveyTool.DomainEntities.AssemblyInfo.cs
+C:\Users\tostd\Desktop\Cap-Index-Assessment\CapIndexSurveyTool.DomainEntities\obj\Debug\net9.0\CapIndexSurveyTool.DomainEntities.csproj.CoreCompileInputs.cache
+C:\Users\tostd\Desktop\Cap-Index-Assessment\CapIndexSurveyTool.DomainEntities\bin\Debug\net9.0\CapIndexSurveyTool.DomainEntities.deps.json
+C:\Users\tostd\Desktop\Cap-Index-Assessment\CapIndexSurveyTool.DomainEntities\bin\Debug\net9.0\CapIndexSurveyTool.DomainEntities.dll
+C:\Users\tostd\Desktop\Cap-Index-Assessment\CapIndexSurveyTool.DomainEntities\bin\Debug\net9.0\CapIndexSurveyTool.DomainEntities.pdb
+C:\Users\tostd\Desktop\Cap-Index-Assessment\CapIndexSurveyTool.DomainEntities\obj\Debug\net9.0\CapIndexSurveyTool.DomainEntities.dll
+C:\Users\tostd\Desktop\Cap-Index-Assessment\CapIndexSurveyTool.DomainEntities\obj\Debug\net9.0\refint\CapIndexSurveyTool.DomainEntities.dll
+C:\Users\tostd\Desktop\Cap-Index-Assessment\CapIndexSurveyTool.DomainEntities\obj\Debug\net9.0\CapIndexSurveyTool.DomainEntities.pdb
+C:\Users\tostd\Desktop\Cap-Index-Assessment\CapIndexSurveyTool.DomainEntities\obj\Debug\net9.0\ref\CapIndexSurveyTool.DomainEntities.dll

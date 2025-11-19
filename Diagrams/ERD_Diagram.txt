@@ -1,0 +1,64 @@
+ERD Structure
+┌─────────────────────┐
+│       Survey        │
+│─────────────────────│
+│ Id : int (PK)       │
+│ Title : string       │
+│ Description : string?│
+└─────────┬───────────┘
+          │ 1 ──── * 
+          │
+┌─────────────────────┐
+│      Question       │
+│─────────────────────│
+│ Id : int (PK)       │
+│ SurveyId : int (FK) │ → Survey.Id
+│ Text : string        │
+│ QuestionType : enum {SingleChoice, MultipleChoice, FreeText} │
+│ ParentQuestionId: int? (FK self) │
+│ VisibilityAnswerId : int? (FK → AnswerOption.Id) │
+└─────────┬───────────┘
+          │ 1 ──── * 
+          │
+┌─────────────────────┐
+│    AnswerOption     │
+│─────────────────────│
+│ Id : int (PK)       │
+│ QuestionId : int (FK) → Question.Id │
+│ Text : string        │
+│ Weight : int         │
+└─────────────────────┘
+
+
+┌─────────────────────┐
+│      Response       │
+│─────────────────────│
+│ Id : int (PK)       │
+│ SurveyId : int (FK) │ → Survey.Id
+│ SubmittedAt : DateTime │
+│ TotalScore : int     │
+└─────────┬───────────┘
+          │ 1 ──── * 
+          │
+┌─────────────────────┐
+│   AnswerResponse    │
+│─────────────────────│
+│ Id : int (PK)       │
+│ ResponseId : int (FK) → Response.Id │
+│ QuestionId : int (FK) → Question.Id │
+│ AnswerOptionId : int? (FK → AnswerOption.Id) │
+│ FreeText : string?   │
+│ Weight : int         │
+└─────────────────────┘
+
+Relationships
+
+Survey → Questions = 1 to many
+
+Question → AnswerOptions = 1 to many
+
+Question → Question (Parent) = self-referencing (optional)
+
+Survey → Response = 1 to many
+
+Response → AnswerResponse = 1 to many

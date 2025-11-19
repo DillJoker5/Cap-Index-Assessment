@@ -1,0 +1,4 @@
+C:\Users\tostd\Desktop\Cap-Index-Assessment\CapIndexSurveyTool.Infrastructure\obj\Debug\net9.0\CapIndexSurveyTool.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tostd\Desktop\Cap-Index-Assessment\CapIndexSurveyTool.Infrastructure\obj\Debug\net9.0\CapIndexSurveyTool.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\tostd\Desktop\Cap-Index-Assessment\CapIndexSurveyTool.Infrastructure\obj\Debug\net9.0\CapIndexSurveyTool.Infrastructure.AssemblyInfo.cs
+C:\Users\tostd\Desktop\Cap-Index-Assessment\CapIndexSurveyTool.Infrastructure\obj\Debug\net9.0\CapIndexSurveyTool.Infrastructure.csproj.CoreCompileInputs.cache
